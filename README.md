@@ -443,3 +443,6 @@ GitHub: [@saloni0x404](https://github.com/saloni0x404)
 *Building practical skills in security monitoring, threat detection, and incident analysis.*
 
 </p>
+## Learning Journey
+
+I'm exploring GitHub workflows and learning how to contribute to open-source projects.
